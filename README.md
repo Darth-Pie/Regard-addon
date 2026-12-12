@@ -4,8 +4,8 @@
 
 An addon for **World of Warcraft: Forever**.
 
-> **Test build 0.1.0.** It has not been checked in the game yet. Please keep BugSack on, and send Darth-Pie a
-> screenshot of any error it shows, or open an issue on this page.
+> **Test build 0.1.1.** It has been played in the open world without errors, but not yet in a dungeon. Please keep
+> BugSack on, and send Darth-Pie a screenshot of any error it shows, or open an issue on this page.
 
 ![A small red-to-green bar with a plus one over a player's head in the open world.](images/over-heads.png)
 
@@ -15,7 +15,7 @@ Regard keeps a number for every player you have grouped with and shows it as a r
 
 ## Install
 
-1. Download `Regard-0.1.0.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
+1. Download `Regard-0.1.1.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
 2. Unpack it into `World of Warcraft/_forever_/Interface/AddOns/`. You should end up with
    `AddOns/Regard/Regard.toc`.
 3. Start the game. If it is already running, quit and start it again: `/reload` does not pick up a new addon.
