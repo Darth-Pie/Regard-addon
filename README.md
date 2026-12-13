@@ -4,19 +4,18 @@
 
 An addon for **World of Warcraft: Forever**.
 
-> **Test build 0.1.2.** Regard has been played in the open world and through one dungeon. The fixes in this build have
-> not been checked in the game yet. Please keep BugSack on, and send Darth-Pie a screenshot of any error it shows, or
-> open an issue on this page.
+> **Version 0.2.0.** Regard has been played in the open world and in dungeons. The dots in the group finder have not been
+> checked in the game yet. If you see an error, please open an issue on this page.
 
-![A small red-to-green bar with a plus one over a player's head in the open world.](images/over-heads.png)
+![A small red-to-green bar with a plus one, above a player's name and health bar.](images/over-heads.png)
 
-*The bar over a player's head in the open world, here at +1.*
+*The bar over a player's head in the open world, here at +1. The name is hidden in this picture.*
 
 Regard keeps a number for every player you have grouped with and shows it as a red-to-green bar. Nothing is sent to other players. The only thing saved is one table on your own computer.
 
 ## Install
 
-1. Download `Regard-0.1.2.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
+1. Download `Regard-0.2.0.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
 2. Unpack it into `World of Warcraft/_forever_/Interface/AddOns/`. You should end up with
    `AddOns/Regard/Regard.toc`.
 3. Start the game. If it is already running, quit and start it again: `/reload` does not pick up a new addon.
@@ -30,20 +29,28 @@ the game's `WTF` folder, not in the addon's folder.
 
 - Regard adds a little by itself when someone groups with you, resurrects you, buffs you, waves at you or thanks you. Each kind counts at most once per player per day, with a 10-second wait. You set the amounts and switch any of them off in Options. Anything negative is entered by you.
 
+![The Options page: the automatic amounts and the Show settings, with a live preview of the bar.](images/options.png)
+
+*Options: the amount for each automatic kind, what to show, and Size and Width sliders for the bar over heads.*
+
 - Right-click a portrait, a party frame or a name in chat and pick `+Rep`, `-Rep` or `Custom Rep...`. A line in your own chat confirms each one, such as `Regard +1 to Ann Vale (now +3)`.
 
-![The Custom Rep window: the player's bar with a preview tick, a note box and buttons for +1, +3, +5, -5, -3 and -1.](images/custom-rep.png)
+![The Custom Rep window: the player's bar, a note box and buttons for +1, +3, +5, -5, -3 and -1.](images/custom-rep.png)
 
-*Custom Rep...: pick an amount, add a note, press Add.*
+*Custom Rep...: pick an amount, add a note, press Add. The name is hidden in this picture.*
 
 - Every player has a history: the Player window lists every entry with its time, zone and note, and has plus and minus buttons, notes and a `Forget player` button.
 
-![The Player window: a bar at +2 and a history of three entries, two of them automatic.](images/player-window.png)
+![The Player window: a player's bar and the history of their entries, with the automatic ones marked.](images/player-window.png)
 
-*The Player window: the history of one player, with the automatic entries marked.*
+*The Player window: the history of one player, with the name hidden. Right-click an entry to edit its note or delete it.*
 
-- After a dungeon, Regard prints a link in your own chat. It opens a small window where you give each of the other four players a few points or take some away.
+- After a dungeon, Regard prints a link in your own chat. It opens a small window where you give each of the other four players a few points or take some away. In Stratholme and The Shaper's Terrace the link comes when the last boss dies. In other dungeons it comes when you leave after a boss kill.
 - Standings also show as a small bar over a player's head in the open world (it needs friendly nameplates, and Options has Size and Width sliders for it), as a dot beside the leader on each group finder row (with everyone's dots and numbers in the hover tooltip), and in a searchable, sortable list of everyone you have met, from `/regard` or the minimap button.
+
+![The Players page: each player with a bar and a number.](images/players.png)
+
+*The Players page: everyone you have met, searchable and sortable. The names are hidden in this picture.*
 
 ![The minimap button's right-click menu: Open Regard, Automatic rep, Bars over heads, Dots in the group finder, Options, Hide this button.](images/minimap-menu.png)
 
