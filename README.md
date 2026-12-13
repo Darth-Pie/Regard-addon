@@ -4,8 +4,9 @@
 
 An addon for **World of Warcraft: Forever**.
 
-> **Test build 0.1.1.** It has been played in the open world without errors, but not yet in a dungeon. Please keep
-> BugSack on, and send Darth-Pie a screenshot of any error it shows, or open an issue on this page.
+> **Test build 0.1.2.** Regard has been played in the open world and through one dungeon. The fixes in this build have
+> not been checked in the game yet. Please keep BugSack on, and send Darth-Pie a screenshot of any error it shows, or
+> open an issue on this page.
 
 ![A small red-to-green bar with a plus one over a player's head in the open world.](images/over-heads.png)
 
@@ -15,7 +16,7 @@ Regard keeps a number for every player you have grouped with and shows it as a r
 
 ## Install
 
-1. Download `Regard-0.1.1.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
+1. Download `Regard-0.1.2.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
 2. Unpack it into `World of Warcraft/_forever_/Interface/AddOns/`. You should end up with
    `AddOns/Regard/Regard.toc`.
 3. Start the game. If it is already running, quit and start it again: `/reload` does not pick up a new addon.
@@ -63,7 +64,7 @@ Regard reads game events (emotes, resurrection offers, buffs) but never sends an
 - The texts Regard listens for when someone waves or thanks you are the English ones. Other languages do nothing for those two yet.
 - Notes are cut at 255 letters, and a note with accented letters can be cut shorter.
 - Deleting a player's last entry takes them off the list.
-- A `/reload` or disconnect inside a dungeon loses the run: the kills are forgotten and so is the prompt. Once you have left, a waiting rating stays in the minimap button's menu (`Rate your last group`) until you rate the group or close the window with X.
+- Regard follows one dungeon run at a time for the whole account: starting a dungeon on another character replaces a run you left unfinished. A waiting rating stays in the minimap button's menu (`Rate your last group`) until you rate the group or close the window with X.
 
 ## Licence
 
