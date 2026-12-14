@@ -4,9 +4,8 @@
 
 An addon for **World of Warcraft: Forever**.
 
-> **Version 0.3.0.** New look, matching ElvUI and EllesmereUI. It has passed its automated tests but has not been checked
-> in the game yet, and the pictures below still show the old look. If something looks wrong or you see an error, please
-> open an issue on this page.
+> **Version 0.3.1.** New look, matching ElvUI and EllesmereUI. The pictures below still show the old look. If something
+> looks wrong or you see an error, please open an issue on this page.
 
 ![A small red-to-green bar with a plus one, above a player's name and health bar.](images/over-heads.png)
 
@@ -34,7 +33,7 @@ With **ElvUI** or **EllesmereUI**, Regard's windows take that UI's look, accent 
 
 ## Install
 
-1. Download `Regard-0.3.0.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
+1. Download `Regard-0.3.1.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
 2. Unpack it into `World of Warcraft/_forever_/Interface/AddOns/`. You should end up with
    `AddOns/Regard/Regard.toc`.
 3. Start the game. If it is already running, quit and start it again: `/reload` does not pick up a new addon.
