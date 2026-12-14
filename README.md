@@ -4,8 +4,9 @@
 
 An addon for **World of Warcraft: Forever**.
 
-> **Version 0.2.0.** Regard has been played in the open world and in dungeons. The dots in the group finder have not been
-> checked in the game yet. If you see an error, please open an issue on this page.
+> **Version 0.3.0.** New look, matching ElvUI and EllesmereUI. It has passed its automated tests but has not been checked
+> in the game yet, and the pictures below still show the old look. If something looks wrong or you see an error, please
+> open an issue on this page.
 
 ![A small red-to-green bar with a plus one, above a player's name and health bar.](images/over-heads.png)
 
@@ -27,9 +28,13 @@ Regard is for people who only want to know "have I played with this person, and 
 - **Small.** The download is under 100 KB and uses no libraries.
 - **Private.** Ratings cannot be sent, synced, imported or exported.
 
+## Matches your UI
+
+With **ElvUI** or **EllesmereUI**, Regard's windows take that UI's look, accent colour and font, and follow along when you change them. With neither, Regard has a dark green look of its own. To keep that look beside ElvUI or EllesmereUI, turn off `Match ElvUI or EllesmereUI` in Options and type `/reload`.
+
 ## Install
 
-1. Download `Regard-0.2.0.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
+1. Download `Regard-0.3.0.zip` from [Releases](https://github.com/Darth-Pie/Regard-addon/releases).
 2. Unpack it into `World of Warcraft/_forever_/Interface/AddOns/`. You should end up with
    `AddOns/Regard/Regard.toc`.
 3. Start the game. If it is already running, quit and start it again: `/reload` does not pick up a new addon.
